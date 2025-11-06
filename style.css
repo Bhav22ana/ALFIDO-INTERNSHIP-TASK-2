@@ -1,0 +1,34 @@
+body {
+  padding-top: 70px; /* to prevent overlap by fixed navbar */
+  margin: 0;
+}
+
+/* Each section fills screen height */
+.section-img {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* Transparent overlay for text readability */
+.overlay {
+  background-color: rgba(0, 0, 0, 0.2);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Text styling */
+.overlay h1, .overlay h2 {
+  font-size: 3rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+/* Navbar link hover */
+.nav-link:hover {
+  color: #0dcaf0 !important;
+}
